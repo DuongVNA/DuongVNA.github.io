@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DuongVNA Blog</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #006885;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+      max-height: 60px;
+      margin-bottom: 10px;
+    }
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      color: #006885;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #eee;
+      margin-top: 20px;
+      font-size: 0.9em;
+    }
+    .contact {
+      margin-top: 20px;
+      padding: 10px;
+      background: #f0f8fa;
+      border-left: 4px solid #006885;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Vietnam_Airlines_logo.svg" alt="Vietnam Airlines Logo">
+    <h1>Xin chào 👋</h1>
+    <p>Đây là blog cá nhân của tôi trên GitHub Pages</p>
+  </header>
+
+  <main>
+    <h2>Giới thiệu</h2>
+    <p>
+      Tôi là <b>Lê Đình BÌNH DƯƠNG</b> — System Architect | IT Entrepreneur | TravelTech Expert. 
+      Với nhiều kinh nghiệm trong hệ thống Travel-Tech, tôi chuyên sâu vào CRM, OTA/GDS integration, 
+      Data Analytics và AI Pricing.
+    </p>
+
+    <h2>Kinh nghiệm nổi bật</h2>
+    <ul>
+      <li>System Architect trong lĩnh vực du lịch và công nghệ</li>
+      <li>Triển khai các dự án lớn về CRM, OTA/GDS, Data Analytics</li>
+      <li>Founder & Architect tại PPTB Travel & Tech (2020 – nay)</li>
+    </ul>
+
+    <div class="contact">
+      <h2>Liên hệ</h2>
+      <p>Email: <a href="mailto:lebinhduong@vietnamairlines.org.vn">lebinhduong@vietnamairlines.org.vn</a></p>
+      <p><b>CÔNG TY TNHH DỊCH VỤ DU LỊCH VÀ QUẢNG CÁO BÌNH DƯƠNG</b></p>
+      <p>MST: 3703118970</p>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 DuongVNA | GitHub Pages
+  </footer>
+</body>
+</html>
+
+
